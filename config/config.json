@@ -1,0 +1,29 @@
+{
+  "camera": {
+    "device_index": 0,
+    "frame_width": 960,
+    "frame_height": 540,
+    "max_num_hands": 1,
+    "min_detection_confidence": 0.7,
+    "min_tracking_confidence": 0.6
+  },
+  "recognition": {
+    "confidence_threshold": 0.85,
+    "model_path": "models/gesture_classifier.h5",
+    "labels_path": "models/labels.json",
+    "cooldown_seconds": 0.8
+  },
+  "voice_gesture_mode": {
+    "enabled": false,
+    "trigger_words": ["open", "run", "launch"]
+  },
+  "dashboard": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 8765
+  },
+  "logging": {
+    "log_dir": "logs",
+    "log_gesture_history": true
+  }
+}

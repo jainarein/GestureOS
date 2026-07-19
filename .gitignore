@@ -1,0 +1,14 @@
+﻿venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+models/*.h5
+models/labels.json
+dataset/*.csv
+logs/*.jsonl
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+logs/screenshot.png

@@ -1,0 +1,64 @@
+{
+  "open_palm": {
+    "type": "system",
+    "action": "lock_computer",
+    "description": "Lock the computer"
+  },
+  "closed_fist": {
+    "type": "mouse",
+    "action": "left_click",
+    "description": "Left mouse click"
+  },
+  "thumbs_up": {
+    "type": "media",
+    "action": "volume_up",
+    "description": "Increase system volume"
+  },
+  "ok_sign": {
+    "type": "media",
+    "action": "play_pause",
+    "description": "Play / pause media"
+  },
+  "peace_sign": {
+    "type": "app_launcher",
+    "action": "launch_app",
+    "target": "chrome",
+    "description": "Open Chrome"
+  },
+  "pointing_finger": {
+    "type": "mouse",
+    "action": "move_cursor",
+    "description": "Move cursor toward fingertip"
+  },
+  "rock_sign": {
+    "type": "macro",
+    "action": "run_macro",
+    "steps": ["launch_chrome", "launch_vscode", "launch_terminal", "launch_spotify"],
+    "description": "Open dev workspace: Chrome + VS Code + Terminal + Spotify"
+  },
+  "pinch": {
+    "type": "mouse",
+    "action": "scroll",
+    "description": "Scroll based on pinch distance"
+  },
+  "swipe_left": {
+    "type": "browser",
+    "action": "back",
+    "description": "Browser back / previous slide"
+  },
+  "swipe_right": {
+    "type": "browser",
+    "action": "forward",
+    "description": "Browser forward / next slide"
+  },
+  "circle_motion": {
+    "type": "system",
+    "action": "screenshot",
+    "description": "Take a screenshot"
+  },
+  "double_tap": {
+    "type": "mouse",
+    "action": "double_click",
+    "description": "Double click"
+  }
+}
